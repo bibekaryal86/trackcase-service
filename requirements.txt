@@ -9,5 +9,5 @@ pydantic_settings==2.16.4
 pyjwt==2.15.1
 pytz==2026.6
 requests==2.34.2
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
 uvicorn==0.55.0
